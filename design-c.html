@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suka Print | Premium Printing Services Malaysia</title>
+<meta name="description" content="Type your business name and see it on business cards, banners, packaging, stickers, T-shirts and gifts, printed and delivered across Malaysia.">
+<link rel="icon" href="assets/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400..800&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* the visitor's sign: three colours at a time */
+  --sign:#C4261B;--on:#FFFFFF;--trim:#FFD23F;--deep:#C4261B;
+  --wall:#EEF1EE;--ink:#17181A;--soft:#4B4F52;--rule:#C9CFCA;--white:#fff;
+  --road:#00664A;
+  --gut:clamp(18px,3.4vw,56px);--sec:clamp(76px,9.5vw,148px);
+  --out:cubic-bezier(.23,1,.32,1);--move:cubic-bezier(.77,0,.175,1);
+  --disp:"Dela Gothic One","Arial Black",sans-serif;--body:"Albert Sans",system-ui,sans-serif;
+}
+[data-paint=green]{--sign:#0A5A45;--on:#FFDC68;--trim:#FFFFFF;--deep:#0A5A45}
+[data-paint=blue]{--sign:#1B3FA0;--on:#FFFFFF;--trim:#FF9D4A;--deep:#1B3FA0}
+[data-paint=yellow]{--sign:#FFC81F;--on:#1C1716;--trim:#C4261B;--deep:#1C1716}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:var(--wall);color:var(--ink);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul,figure,blockquote,fieldset,dl,dd{margin:0;padding:0;border:0}ul{list-style:none}
+h1,h2{font-family:var(--disp);font-weight:400;letter-spacing:-.025em;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(2rem,4.4vw,4rem)}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:2px}
+img{display:block;max-width:100%;height:auto}
+button,input{font:inherit;color:inherit}
+::selection{background:var(--ink);color:#fff}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:3px}
+.on-sign :focus-visible,.dark :focus-visible{outline-color:currentColor}
+.i{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.i.f{fill:currentColor;stroke:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;background:var(--ink);color:#fff;padding:12px 18px;z-index:30}.skip:focus{top:12px}
+.g{padding-inline:var(--gut)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:12px 24px;background:var(--ink);color:#fff;font-weight:700;font-size:1.0625rem;line-height:1.2;text-decoration:none;border:0;border-radius:5px;cursor:pointer;transition:transform .16s var(--out),background-color .2s,color .2s}
+.btn:active{transform:scale(.97)}
+.btn:hover{background:#34373A}
+.on-sign .btn{background:var(--on);color:var(--sign)}
+.on-sign .btn:hover{background:color-mix(in srgb,var(--on) 86%,var(--sign))}
+.link{font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+.link:hover{text-decoration-thickness:4px}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:#fff}
+.top .g{display:flex;align-items:center;gap:26px;height:76px}
+.logo img{width:138px}
+.nav{display:flex;align-items:center;gap:24px;margin-left:auto;font-weight:600;font-size:1rem}
+.nav>a,.nav summary{display:flex;align-items:center;gap:5px;min-height:44px;text-decoration:none;cursor:pointer;list-style:none}
+.nav summary::-webkit-details-marker{display:none}
+.nav a:hover,.nav summary:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.4em}
+.nav details{position:relative}.nav details .i{transition:transform .2s var(--out)}.nav details[open] summary .i{transform:rotate(180deg)}
+.nav details div{position:absolute;top:52px;left:-16px;min-width:250px;background:#fff;padding:10px;border-radius:5px;box-shadow:0 14px 34px rgba(0,0,0,.16)}
+.nav details div a{display:block;padding:11px 12px;text-decoration:none}
+.find{display:flex;align-items:center;border:2px solid var(--rule);border-radius:5px;height:46px;background:#fff}
+.find:focus-within{border-color:var(--ink)}
+.find input{width:148px;border:0;background:none;padding:0 0 0 14px;outline:0}
+.find input::placeholder{color:#5D6265}
+.find button,.ib{display:grid;place-items:center;width:44px;height:42px;border:0;background:none;cursor:pointer;color:inherit}
+.burger{display:none}
+
+/* the sign */
+.sign{background:var(--sign);color:var(--on);transition:background-color .35s,color .35s;padding:14px}
+.board{border:3px solid var(--trim);padding:clamp(22px,2.1vw,32px) clamp(18px,3vw,46px) clamp(20px,1.8vw,26px);transition:border-color .35s}
+.say{display:flex;justify-content:space-between;align-items:end;gap:18px 48px;flex-wrap:wrap}
+.say h1{font-size:clamp(1.95rem,3.5vw,3.3rem)}
+.say p{max-width:45ch;font-weight:500;font-size:1.125rem;line-height:1.5}
+.name{position:relative;margin-top:clamp(16px,1.4vw,20px)}
+.name label{display:inline-flex;align-items:center;gap:9px;font-weight:700}
+.name input{display:block;width:100%;height:clamp(100px,13.6vw,204px);margin:0;padding:0;border:0;border-bottom:3px dashed color-mix(in srgb,var(--on) 55%,transparent);border-radius:0;background:none;color:var(--on);font-family:var(--disp);font-size:min(13vw,200px);line-height:1;letter-spacing:-.02em;text-align:center;caret-color:var(--trim);outline:0;transition:border-color .2s}
+.name input:hover,.name input:focus{border-bottom:3px solid var(--on)}
+.name input::placeholder{color:var(--on);opacity:.55}
+.name input::selection{background:var(--on);color:var(--sign)}
+.ctl{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px 34px;margin-top:clamp(16px,1.7vw,24px)}
+.paint{display:flex;align-items:center;gap:6px}
+.paint legend{float:left;font-weight:700;margin-right:10px}
+.paint label{position:relative;display:grid;place-items:center;width:46px;height:46px;cursor:pointer}
+.paint input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.paint span{width:34px;height:34px;border-radius:4px;border:2px solid var(--on);background:var(--c);transition:transform .2s var(--out)}
+.paint input:checked+span{transform:scale(1.16);outline:3px solid var(--on);outline-offset:3px}
+.paint input:focus-visible+span{outline:3px dashed var(--on);outline-offset:4px}
+.paint label:nth-of-type(n+2){margin-left:4px}
+.acts{display:flex;align-items:center;flex-wrap:wrap;gap:12px 26px}
+
+/* things with your name on */
+.street{--u:min(1.02px,calc(100vw/1410));background:linear-gradient(var(--wall) 0 0) top/100% calc(100% - 84px) no-repeat,#D9DEDA;overflow:hidden}
+.street ul{display:flex;justify-content:space-between;align-items:end;gap:14px;padding-top:34px}
+.street a{display:block;text-decoration:none;text-align:center}
+.street svg.o{display:block;margin-inline:auto;width:calc(var(--w)*var(--u));height:auto;overflow:visible;transition:transform .35s var(--out)}
+@media (hover:hover) and (pointer:fine){.street a:hover svg.o{transform:translateY(-8px)}.street a:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}}
+.street span{display:block;height:84px;padding-top:15px;line-height:1.35;white-space:nowrap}
+.street b{display:block;font-weight:700}
+.o .s{fill:var(--sign);transition:fill .35s}.o .t{fill:var(--trim);transition:fill .35s}
+.o text,.rail text{font-family:var(--disp);letter-spacing:-.02em;text-anchor:middle}
+.o .on{fill:var(--on);transition:fill .35s}.o .dp{fill:var(--deep);transition:fill .35s}
+
+/* row of vertical signs */
+.rack{padding-block:var(--sec)}
+.head{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:16px 40px;margin-bottom:clamp(30px,3.6vw,54px)}
+.head p{max-width:46ch;color:var(--soft);font-size:1.125rem}
+.shops{--tab:clamp(82px,7.4vw,106px);--gap:8px;container-type:inline-size}
+.row{display:grid;gap:var(--gap);height:620px;transition:grid-template-columns .55s var(--move)}
+.shop{position:relative;display:flex;overflow:hidden;background:var(--c);color:var(--k);min-width:0}
+.shop>h3{flex:none;width:var(--tab);font:inherit}
+.shop>h3 button{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:24px 0 20px;border:0;background:none;cursor:pointer;color:inherit}
+.shop>h3 button:focus-visible{outline:3px solid currentColor;outline-offset:-8px}
+.shop .v{writing-mode:vertical-rl;font-family:var(--disp);font-size:clamp(1.8rem,2.7vw,2.45rem);letter-spacing:-.02em;line-height:1;white-space:nowrap}
+.shop .fr{font-size:.9375rem;font-weight:600;line-height:1.3;text-align:center}
+.shop:not(.open)>h3 button:hover{background:rgba(255,255,255,.14)}
+.shop:not(.open)>h3 button:hover .v{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.18em}
+.in{flex:none;width:calc(100cqw - 6*var(--tab) - 5*var(--gap));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(22px,2.6vw,42px);padding:24px 24px 24px 10px;opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
+.open .in{opacity:1;visibility:visible;transition:opacity .35s .22s}
+.in ul{display:flex;flex-direction:column}.in li{flex:1}.in li a{height:100%}
+.in li a{display:flex;align-items:center;font-size:1.125rem;justify-content:space-between;gap:16px;padding:13px 0;border-top:1px solid color-mix(in srgb,var(--k) 38%,transparent);text-decoration:none;font-weight:600;line-height:1.3}
+.in li a b{font-weight:800;font-size:1.5rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.in li a:hover span{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
+.in figure{position:relative;height:100%;min-height:0}
+.in figure img{width:100%;height:100%;object-fit:cover}
+.in figure.cut{display:grid;place-items:center}.in figure.cut img{height:auto;object-fit:contain;filter:drop-shadow(0 22px 20px rgba(0,0,0,.28))}
+
+/* clothes rail */
+.tees{background:#fff;padding-block:var(--sec) clamp(64px,7vw,104px);overflow:hidden}
+.rail{position:relative;height:clamp(250px,27vw,390px);margin-top:4px}
+.rail::before{content:"";position:absolute;left:0;right:0;top:18px;height:8px;background:var(--ink)}
+.rail svg{position:absolute;left:0;top:0;height:100%;width:auto;aspect-ratio:240/290;transform-origin:50% 7%;transition:transform .45s var(--out),opacity .2s}
+.rail .out{opacity:0}
+.rail .s{fill:var(--sign);transition:fill .35s}.rail .on{fill:var(--on);transition:fill .35s}
+.bill{display:grid;grid-template-columns:minmax(0,1.15fr) auto auto;align-items:end;gap:28px clamp(30px,5vw,84px);margin-top:clamp(28px,3vw,44px)}
+.qty label{display:block;font-weight:700;font-size:1.1875rem;margin-bottom:8px}
+.qty div{display:flex;align-items:center;gap:20px}
+.qty [type=number]{width:92px;height:54px;border:2px solid var(--ink);border-radius:5px;text-align:center;font-weight:800;font-size:1.3rem;font-variant-numeric:tabular-nums;appearance:textfield;-moz-appearance:textfield;background:#fff}
+.qty [type=number]::-webkit-inner-spin-button{appearance:none;margin:0}
+.qty [type=range]{appearance:none;flex:1;min-width:0;height:44px;margin:0;background:linear-gradient(var(--ink) 0 0) center/100% 4px no-repeat;cursor:grab}
+.qty [type=range]::-webkit-slider-thumb{appearance:none;width:34px;height:34px;border-radius:5px;background:var(--deep);border:4px solid #fff;outline:2px solid var(--ink)}
+.qty [type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:5px;background:var(--deep);border:4px solid #fff;outline:2px solid var(--ink)}
+.qty p{color:var(--soft);font-weight:500;min-height:1.6em;margin-top:6px}
+.sum output{display:block;font:400 clamp(3rem,6vw,5.4rem)/1 var(--disp);letter-spacing:-.035em;font-variant-numeric:tabular-nums;min-width:4.4ch}
+.sum span{font-weight:700;font-size:1.1875rem}
+.bill .acts{flex-direction:column;align-items:flex-start;gap:6px}
+
+/* work */
+.dark{background:var(--ink);color:#fff}
+.work{padding-block:var(--sec) clamp(56px,6vw,90px)}
+.dark .head p{color:#C9CDCF}
+.ph{display:flex;gap:10px;margin-bottom:16px}
+.ph figure{flex:var(--r) 1 0;min-width:0}
+.ph img{width:100%;aspect-ratio:var(--r);object-fit:cover}
+.ph figcaption{padding:9px 0 0;font-weight:600;color:#DDE0E1}
+
+/* road sign */
+.road{padding-top:var(--sec);background:linear-gradient(var(--wall) 0 0) top/100% calc(100% - 60px) no-repeat,#8D9591}
+.gantry{background:var(--road);color:#fff;border-radius:22px;padding:10px;position:relative;z-index:1}
+.gantry>div{border:5px solid #fff;border-radius:14px;padding:clamp(24px,3.6vw,54px) clamp(18px,4vw,62px)}
+.gantry h2{margin-bottom:clamp(18px,2.4vw,34px)}
+table{width:100%;border-collapse:collapse;font-weight:700}
+thead th{font-size:1rem;font-weight:600;text-align:left;padding:0 0 8px}
+tbody th,tbody td{padding:clamp(12px,1.5vw,20px) 14px clamp(12px,1.5vw,20px) 0;border-top:2px solid rgba(255,255,255,.45);text-align:left;font-size:clamp(1.2rem,2.3vw,2.1rem);line-height:1.2;vertical-align:baseline}
+tbody td:last-child,thead th:last-child{text-align:right;padding-right:0;white-space:nowrap}
+td small{display:block;font-size:1rem;font-weight:600;margin-top:4px}
+.posts{display:flex;justify-content:space-between;padding-inline:14%;height:118px}
+.posts i{width:22px;background:linear-gradient(90deg,#6E7673,#A9B1AD 45%,#6E7673)}
+
+/* reviews and story */
+.rev{padding-block:var(--sec)}
+.rev h2{margin-bottom:clamp(30px,3.6vw,54px)}
+.rev blockquote{display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,3.2fr);gap:10px 40px;padding:clamp(22px,2.4vw,36px) 0;border-top:2px solid var(--ink)}
+.rev footer{font-weight:700}
+.rev p{font-size:clamp(1.2rem,1.75vw,1.6rem);line-height:1.45;font-weight:500;max-width:62ch;text-wrap:pretty}
+.story{background:#fff;padding-block:var(--sec);}
+.story .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:44px clamp(40px,7vw,120px);align-items:start}
+.story p{font-size:1.1875rem;margin-top:20px;max-width:46ch}
+.story .link{margin-top:16px}
+.svc li{border-top:2px solid var(--rule)}.svc li:last-child{border-bottom:2px solid var(--rule)}
+.svc a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:4px 24px;padding:17px 0;text-decoration:none;align-items:baseline}
+.svc b{font-size:1.25rem;font-weight:800}.svc a:hover b{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.2em}
+.svc span{color:var(--soft);line-height:1.45}
+
+/* closing sign */
+.last .board{text-align:center;padding-block:clamp(44px,5.6vw,88px) clamp(38px,4.4vw,66px)}
+.last .big{display:block;height:clamp(90px,14vw,210px);line-height:1;font-family:var(--disp);letter-spacing:-.02em;white-space:nowrap;display:grid;place-items:center;overflow:hidden}
+.last h2{font-size:clamp(1.6rem,3vw,2.7rem)}
+.last .acts{justify-content:center;margin-top:30px}
+
+.foot{background:#fff;padding-block:clamp(50px,5.5vw,84px) 34px}
+.fg{display:grid;grid-template-columns:1.35fr .8fr .8fr 1.45fr;gap:38px clamp(26px,4vw,64px)}
+.foot h3{font-size:1.0625rem;font-weight:800;margin-bottom:8px}
+.foot address{font-style:normal;margin-top:18px;line-height:1.75}
+.foot li a{display:inline-block;padding:5px 0;text-decoration:none}.foot li a:hover{text-decoration:underline}
+.news{display:flex;gap:8px;margin-top:14px}
+.news input{flex:1;min-width:0;height:54px;border:2px solid #7B8184;border-radius:5px;padding:0 14px;background:#fff}
+.news input::placeholder{color:#5D6265}.news input:focus{border-color:var(--ink)}
+.msg{min-height:1.6em;margin-top:8px;font-weight:600}
+.legal{margin-top:40px;padding-top:20px;border-top:2px solid var(--rule);color:var(--soft)}
+
+@media (max-width:1240px){.find{display:none}.nav{gap:20px}.in{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}
+@media (max-width:980px){
+  .burger{display:grid;margin-left:auto}.top .g{gap:8px}
+  .top .btn{order:-1;margin-left:auto;min-height:44px;padding:8px 16px}.logo{order:-2}.burger{margin-left:0}
+  .nav{position:absolute;left:0;right:0;top:76px;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:8px var(--gut) 22px;box-shadow:0 20px 30px rgba(0,0,0,.14);visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .18s,transform .22s var(--out),visibility 0s .22s}
+  .nav.on{visibility:visible;opacity:1;transform:none;transition:opacity .18s,transform .22s var(--out)}
+  .nav>a,.nav summary{min-height:50px;font-size:1.125rem}
+  .nav details div{position:static;box-shadow:none;padding:0 0 8px}
+  .find{display:flex;margin-top:12px;height:52px;order:9}.find input{flex:1}
+  .street{--u:.92px}
+  .street ul{overflow-x:auto;scroll-snap-type:x proximity;gap:34px;padding-inline:var(--gut);margin-inline:calc(var(--gut)*-1);scrollbar-width:none}
+  .street ul::-webkit-scrollbar{display:none}.street li{flex:none;scroll-snap-align:center}
+  .shops{container-type:normal}
+  .row{display:block;height:auto}
+  .shop{display:block;margin-bottom:8px}
+  .shop>h3{width:auto}
+  .shop>h3 button{flex-direction:row;height:auto;padding:20px 18px}
+  .shop .v{writing-mode:horizontal-tb;font-size:clamp(1.35rem,5.6vw,2rem)}
+  .shop .fr br{display:none}
+  .in{display:none;width:auto;padding:0 18px 22px;transition:none}
+  .open .in{display:grid;transition:none}
+  .in figure{aspect-ratio:1;height:auto}
+  .bill{grid-template-columns:1fr auto}.qty{grid-column:1/-1}
+  .story .g{grid-template-columns:1fr}
+  .fg{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .sign{padding:9px}.logo img{width:118px}.top .btn{padding:8px 14px;font-size:1rem;white-space:nowrap}
+  .ctl{align-items:stretch;flex-direction:column}
+  .on-sign .acts .btn{width:100%}.ctl .link{display:none}
+  .in{grid-template-columns:1fr}.in figure{aspect-ratio:4/3;order:-1}
+  .bill{grid-template-columns:1fr}.bill .btn{width:100%}.bill .acts{align-items:stretch}
+  .ph{flex-wrap:wrap}.ph figure{flex:1 1 40%}.ph .wide{flex-basis:100%;order:-1}
+  .rev blockquote{grid-template-columns:1fr}.rev footer{order:2}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  tbody tr{display:grid;grid-template-columns:1fr auto;border-top:2px solid rgba(255,255,255,.45);padding:14px 0}
+  tbody th,tbody td{border:0;padding:0}tbody th{grid-column:1/-1;font-size:1.3rem}
+  tbody td{font-size:1.0625rem;font-weight:600;margin-top:4px}tbody td:last-child{font-size:1.3rem;font-weight:700}
+  .svc a{grid-template-columns:1fr}
+  .fg{grid-template-columns:1fr 1fr}.fg>:first-child,.fg>:last-child{grid-column:1/-1}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="find" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16zM13 7l4 4"/></symbol>
+  <symbol id="cart" viewBox="0 0 24 24"><path d="M2 3h3l2.6 12.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.2L21 7H6"/><circle cx="9.5" cy="20" r="1.2"/><circle cx="17.5" cy="20" r="1.2"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="g">
+  <a class="logo" href="https://www.sukaprint.com/" aria-label="SukaPrint home"><img src="assets/logo.webp" width="480" height="148" alt="SukaPrint"></a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="https://www.sukaprint.com/products">Products</a>
+    <details><summary>Catalogs <svg class="i"><use href="#down"/></svg></summary><div>
+      <a href="https://www.sukaprint.com/assets/Shirt-catalogue.pdf">Shirt catalogue (PDF)</a>
+      <a href="https://www.sukaprint.com/assets/second-catalog.pdf">Second catalogue (PDF)</a>
+      <a href="https://www.sukaprint.com/assets/Products-Pricing.pdf">Products and pricing (PDF)</a></div></details>
+    <a href="https://www.sukaprint.com/services">Services</a>
+    <a href="https://www.sukaprint.com/about">About Us</a>
+    <a href="https://www.sukaprint.com/contact">Contact</a>
+    <form class="find" role="search" action="https://www.sukaprint.com/products"><label class="sr" for="find-q">Search products</label><input id="find-q" name="search" type="search" placeholder="Search products" required><button aria-label="Search"><svg class="i"><use href="#find"/></svg></button></form>
+  </nav>
+  <a class="ib" href="https://www.sukaprint.com/cart" aria-label="Cart"><svg class="i"><use href="#cart"/></svg></a>
+  <a class="btn" href="https://wa.me/601114141509?text=Hi%20SukaPrint%2C%20I%27d%20like%20a%20quote%20for%20" target="_blank" rel="noopener">Get a quote</a>
+  <button class="ib burger" id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="i"><use href="#menu"/></svg></button>
+</div></header>
+
+<main id="main">
+<section class="sign on-sign" aria-labelledby="h1"><div class="board">
+  <div class="say"><h1 id="h1">Put your name on it.</h1>
+    <p>Business cards, banners, packaging, T&#8209;shirts and gifts, printed in high&#8209;quality materials and delivered across Malaysia.</p></div>
+  <div class="name"><label for="nm"><svg class="i"><use href="#pen"/></svg> Type your business name</label>
+    <input id="nm" type="text" value="Kedai Mira" maxlength="24" placeholder="Your name" autocomplete="off" spellcheck="false" enterkeyhint="done"></div>
+  <div class="ctl">
+    <fieldset class="paint"><legend>Sign colour</legend>
+      <label title="Red"><input type="radio" name="paint" value="red" checked aria-label="Red"><span style="--c:#C4261B"></span></label>
+      <label title="Green"><input type="radio" name="paint" value="green" aria-label="Green"><span style="--c:#0A5A45"></span></label>
+      <label title="Blue"><input type="radio" name="paint" value="blue" aria-label="Blue"><span style="--c:#1B3FA0"></span></label>
+      <label title="Yellow"><input type="radio" name="paint" value="yellow" aria-label="Yellow"><span style="--c:#FFC81F"></span></label>
+    </fieldset>
+    <div class="acts"><a class="link" href="#prices">See all prices</a><a class="btn js-wa" href="https://wa.me/601114141509" target="_blank" rel="noopener"><svg class="i f"><use href="#wa"/></svg> Print this name</a></div>
+  </div>
+</div></section>
+
+<section class="street g" aria-label="Your name on SukaPrint products"><ul tabindex="-1">
+  <li><a href="https://www.sukaprint.com/products/69e64a82514a0e7d41fb9d02"><svg class="o" style="--w:112" viewBox="0 0 120 276" aria-hidden="true"><rect x="7" y="0" width="106" height="7" rx="3" fill="#8E9693"/><rect class="s" x="10" y="6" width="100" height="250"/><rect class="t" x="10" y="232" width="100" height="10"/><text class="on" data-fit="206,72,2" data-at="60,119" data-rot="-90"></text><path d="M2 256h116v11H2z" fill="#2B2E30"/><path d="M12 267h16v6H8zM92 267h16l4 6H92z" fill="#2B2E30"/></svg><span><b>Pull-up banner</b>RM120.00</span></a></li>
+  <li><a href="#tees"><svg class="o" style="--w:224" viewBox="0 0 240 232" aria-hidden="true"><use href="#tee-s"/><text class="on" data-fit="112,74,3" data-at="120,104"></text></svg><span><b>T-shirt</b>from RM11.00</span></a></li>
+  <li><a href="https://www.sukaprint.com/products?search=Custom%20Mailer%20Boxes"><svg class="o" style="--w:222" viewBox="0 0 230 158" aria-hidden="true"><path d="M4 48 34 4h162l30 44z" fill="#DDB887"/><path d="M4 48h222v104H4z" fill="#C79A66"/><path class="s" d="M4 66h222v68H4z"/><path d="M101 4h28l5 44H96z" fill="#CFA673"/><text class="on" data-fit="196,50,1" data-at="115,100"></text></svg><span><b>Mailer box</b>RM2.50</span></a></li>
+  <li><a href="https://www.sukaprint.com/products?search=Die-Cut%20Vinyl%20Stickers"><svg class="o" style="--w:176" viewBox="0 0 180 130" aria-hidden="true"><g transform="rotate(-7 90 65)" style="filter:drop-shadow(0 4px 4px rgba(0,0,0,.28))"><text data-fit="156,94,2" data-at="90,65" fill="#fff" stroke="#fff" stroke-width="20" stroke-linejoin="round"></text><text class="dp" data-fit="156,94,2" data-at="90,65"></text></g></svg><span><b>Die-cut stickers</b>RM0.50</span></a></li>
+  <li><a href="https://www.sukaprint.com/products/69e64a82514a0e7d41fb9cfc"><svg class="o" style="--w:196" viewBox="0 0 200 142" aria-hidden="true"><g style="filter:drop-shadow(0 5px 5px rgba(0,0,0,.2))"><path class="s" d="M44 8 194 26 183 116 33 98z"/></g><g style="filter:drop-shadow(0 4px 5px rgba(0,0,0,.24))"><path d="M6 38h156v98H6z" fill="#fff"/></g><path class="s" d="M6 126h156v10H6z"/><text class="dp" data-fit="128,46,2" data-at="84,80"></text></svg><span><b>Business cards</b>RM15.00</span></a></li>
+  <li><a href="https://www.sukaprint.com/products?search=Canvas%20Tote%20Bag"><svg class="o" style="--w:158" viewBox="0 0 160 242" aria-hidden="true"><path d="M50 92V44a30 34 0 0 1 60 0v48" fill="none" stroke="#CDBE9F" stroke-width="10"/><path d="M12 78h136l8 156q-76 8-152 0z" fill="#EBDFC5"/><path d="M12 78h136l.7 12H11.300z" fill="#D8C9A9"/><text class="dp" data-fit="112,84,3" data-at="80,160"></text></svg><span><b>Canvas tote bag</b>RM6.50</span></a></li>
+  <li><a href="https://www.sukaprint.com/products/69e64a82514a0e7d41fb9d04"><svg class="o" style="--w:160" viewBox="0 0 164 250" aria-hidden="true"><path d="M30 20h112l18 228h-12L128 40z" fill="#6E7673"/><path d="M14 8h124a8 8 0 0 1 8 8v204H6V16a8 8 0 0 1 8-8z" fill="#2B2E30"/><path d="M8 218h13v30H8zM131 218h13v30h-13z" fill="#2B2E30"/><path class="s" d="M16 18h120v192H16z"/><text class="on" data-fit="102,104,3" data-at="76,86"></text><path class="t" d="M40 172h50v-14l26 23-26 23v-14H40z"/></svg><span><b>A-frame sign</b>RM150.00</span></a></li>
+</ul></section>
+
+<section class="rack g" id="prices" aria-labelledby="h2">
+  <div class="head"><h2 id="h2">31 things to print it&nbsp;on</h2><p>Every product in the SukaPrint shop, with its starting price. <a class="link" href="https://www.sukaprint.com/products">Open the shop</a></p></div>
+  <div class="shops"><div class="row" id="row">
+    <div class="shop on-sign" style="--c:#C4261B;--k:#fff;--on:#fff;--sign:#C4261B"><h3><button type="button" aria-expanded="false"><span class="v">Business Cards</span><span class="fr">from<br> RM15.00</span></button></h3>
+      <div class="in"><ul><li><a href="https://www.sukaprint.com/products/69e64a82514a0e7d41fb9cfc"><span>Standard</span><b>RM15.00</b></a></li><li><a href="https://www.sukaprint.com/products/69e64a82514a0e7d41fb9cff"><span>Glossy</span><b>RM20.00</b></a></li><li><a href="https://www.sukaprint.com/products/69e64a82514a0e7d41fb9cfe"><span>Matte finish</span><b>RM25.00</b></a></li><li><a href="https://www.sukaprint.com/products/69e64a82514a0e7d41fb9d00"><span>Rounded corner</span><b>RM30.00</b></a></li><li><a href="https://www.sukaprint.com/products/69e64a82514a0e7d41fb9cfd"><span>Premium foil</span><b>RM45.00</b></a></li></ul><figure><img src="assets/p-foil.webp" loading="lazy" alt="Gold foil business cards"></figure></div></div>
+    <div class="shop on-sign" style="--c:#1B3FA0;--k:#fff;--on:#fff;--sign:#1B3FA0"><h3><button type="button" aria-expanded="false"><span class="v">Banners &amp; Signs</span><span class="fr">from<br> RM15.00</span></button></h3>
+      <div class="in"><ul><li><a href="https://www.sukaprint.com/products?search=Corrugated%20Plastic%20Yard%20Sign"><span>Plastic yard sign</span><b>RM15.00</b></a></li><li><a href="https://www.sukaprint.com/products/69e64a82514a0e7d41fb9d01"><span>Vinyl outdoor banner, 6x4 ft</span><b>RM85.00</b></a></li><li><a href="https://www.sukaprint.com/products/69e64a82514a0e7d41fb9d03"><span>Mesh banner</span><b>RM95.00</b></a></li><li><a href="https://www.sukaprint.com/products/69e64a82514a0e7d41fb9d02"><span>Pull-up banner</span><b>RM120.00</b></a></li><li><a href="https://www.sukaprint.com/products/69e64a82514a0e7d41fb9d04"><span>A-frame sidewalk sign</span><b>RM150.00</b></a></li></ul><figure><img src="assets/p-mesh.webp" loading="lazy" alt="Printed mesh banner"></figure></div></div>
+    <div class="shop on-sign" style="--c:#FFC81F;--k:#1C1716;--on:#1C1716;--sign:#FFC81F"><h3><button type="button" aria-expanded="false"><span class="v">Packaging</span><span class="fr">from<br> RM0.25</span></button></h3>
+      <div class="in"><ul><li><a href="https://www.sukaprint.com/products?search=Custom%20Tissue%20Paper"><span>Custom tissue paper</span><b>RM0.25</b></a></li><li><a href="https://www.sukaprint.com/products?search=Poly%20Mailer%20Bags"><span>Poly mailer bags</span><b>RM0.45</b></a></li><li><a href="https://www.sukaprint.com/products?search=Kraft%20Paper%20Bags"><span>Kraft paper bags</span><b>RM0.80</b></a></li><li><a href="https://www.sukaprint.com/products?search=Product%20Cartons"><span>Product cartons</span><b>RM1.20</b></a></li><li><a href="https://www.sukaprint.com/products?search=Custom%20Mailer%20Boxes"><span>Custom mailer boxes</span><b>RM2.50</b></a></li></ul><figure class="cut"><img src="assets/box.webp" loading="lazy" alt="Printed mailer box"></figure></div></div>
+    <div class="shop on-sign" style="--c:#0A5A45;--k:#fff;--on:#fff;--sign:#0A5A45"><h3><button type="button" aria-expanded="false"><span class="v">Stickers &amp; Labels</span><span class="fr">from<br> RM0.10</span></button></h3>
+      <div class="in"><ul><li><a href="https://www.sukaprint.com/products?search=Roll%20Labels"><span>Roll labels</span><b>RM0.10</b></a></li><li><a href="https://www.sukaprint.com/products?search=Clear%20Product%20Labels"><span>Clear product labels</span><b>RM0.15</b></a></li><li><a href="https://www.sukaprint.com/products?search=Die-Cut%20Vinyl%20Stickers"><span>Die-cut vinyl stickers</span><b>RM0.50</b></a></li><li><a href="https://www.sukaprint.com/products?search=Holographic%20Stickers"><span>Holographic stickers</span><b>RM1.20</b></a></li><li><a href="https://www.sukaprint.com/products?search=Bumper%20Stickers"><span>Bumper stickers</span><b>RM2.50</b></a></li></ul><figure><img src="assets/p-stickers.webp" loading="lazy" alt="Die-cut vinyl stickers"></figure></div></div>
+    <div class="shop on-sign" style="--c:#17181A;--k:#fff;--on:#fff;--sign:#17181A"><h3><button type="button" aria-expanded="false"><span class="v">Booklets &amp; Flyers</span><span class="fr">from<br> RM0.15</span></button></h3>
+      <div class="in"><ul><li><a href="https://www.sukaprint.com/products?search=Flyers"><span>Flyers and leaflets</span><b>RM0.15</b></a></li><li><a href="https://www.sukaprint.com/products?search=Tri-Fold%20Brochures"><span>Tri-fold brochures</span><b>RM0.85</b></a></li><li><a href="https://www.sukaprint.com/products?search=Saddle-Stitched%20Booklet"><span>Saddle-stitched booklet</span><b>RM4.50</b></a></li><li><a href="https://www.sukaprint.com/products?search=Spiral%20Bound%20Presentation"><span>Spiral bound presentation</span><b>RM6.00</b></a></li><li><a href="https://www.sukaprint.com/products?search=Perfect%20Bound%20Book"><span>Perfect bound book</span><b>RM8.50</b></a></li></ul><figure class="cut"><img src="assets/booklet.webp" loading="lazy" alt="Printed booklet"></figure></div></div>
+    <div class="shop on-sign" style="--c:#B5125F;--k:#fff;--on:#fff;--sign:#B5125F"><h3><button type="button" aria-expanded="false"><span class="v">Gifts</span><span class="fr">from<br> RM1.00</span></button></h3>
+      <div class="in"><ul><li><a href="https://www.sukaprint.com/products?search=Custom%20Laser%20Engraving"><span>Laser engraving, per unit</span><b>RM1.00</b></a></li><li><a href="https://www.sukaprint.com/products?search=Canvas%20Tote%20Bag"><span>Canvas tote bag</span><b>RM6.50</b></a></li><li><a href="https://www.sukaprint.com/products?search=Custom%20Ceramic%20Mug"><span>Custom ceramic mug</span><b>RM8.50</b></a></li><li><a href="https://www.sukaprint.com/products?search=Engraved%20Metal%20Pen"><span>Engraved metal pen</span><b>RM12.00</b></a></li><li><a href="https://www.sukaprint.com/products?search=Custom%20Notebook"><span>Custom notebook</span><b>RM15.00</b></a></li><li><a href="https://www.sukaprint.com/products?search=Branded%20Vacuum%20Flask"><span>Branded vacuum flask</span><b>RM22.00</b></a></li></ul><figure class="cut"><img src="assets/bottles.webp" loading="lazy" alt="Two bottles printed with names"></figure></div></div>
+  </div></div>
+</section>
+
+<section class="tees" id="tees" aria-labelledby="h3">
+  <div class="g"><div class="head"><h2 id="h3">Shirts for the whole&nbsp;team</h2><p>Roundneck T-shirt with print. Send your design, we check it for free, and your order is completed in 3 to 7 days.</p></div></div>
+  <div class="rail" id="rail" aria-hidden="true"></div>
+  <div class="g bill">
+    <div class="qty"><label for="qty">How many shirts?</label><div><input id="qty" type="number" inputmode="numeric" min="1" max="999" value="20"><input id="qr" type="range" min="1" max="60" value="20" aria-label="Number of shirts, 1 to 60"></div><p id="hint">RM11 each from 10 shirts, RM15 each below 10.</p></div>
+    <div class="sum" aria-live="polite"><output id="sum" for="qty">RM220</output><span id="each">RM11 each</span></div>
+    <div class="acts"><a class="btn" id="order" href="https://wa.me/601114141509" target="_blank" rel="noopener"><svg class="i f"><use href="#wa"/></svg> <span id="ob">Order 20 shirts</span></a><a class="link" href="https://www.sukaprint.com/assets/Shirt-catalogue.pdf">Shirt catalogue (PDF)</a></div>
+  </div>
+</section>
+
+<section class="work dark" aria-labelledby="h4"><div class="g">
+  <div class="head"><h2 id="h4">Names we’ve already printed</h2><p>A glimpse into the custom printing projects we’ve delivered for our clients across Malaysia.</p></div>
+  <div class="ph">
+    <figure style="--r:.75"><img src="assets/w-keychain.webp" width="1280" height="1921" loading="lazy" alt="Hand holding a shaped rubber keychain for Team Badboys"><figcaption>Shaped keychain</figcaption></figure>
+    <figure class="wide" style="--r:1.5"><img src="assets/w-jackets.webp" width="1280" height="853" loading="lazy" alt="Black team jackets with a printed crest, shown front and back"><figcaption>Team jackets</figcaption></figure>
+    <figure style="--r:1"><img src="assets/w-bottles.webp" width="1280" height="960" loading="lazy" alt="Purple and blue bottles printed with a logo and names"><figcaption>Named bottles</figcaption></figure>
+  </div>
+  <div class="ph">
+    <figure class="wide" style="--r:1.5"><img src="assets/w-tags.webp" width="1280" height="853" loading="lazy" alt="Printed bag tags clipped to two backpacks"><figcaption>Bag tags</figcaption></figure>
+    <figure class="wide" style="--r:1.5"><img src="assets/w-notebooks.webp" width="1280" height="853" loading="lazy" alt="White flask and spiral notebooks with a company logo"><figcaption>Branded flask and notebooks</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="road g" aria-labelledby="h5">
+  <div class="gantry on-sign"><div><h2 id="h5">Delivered to every state</h2>
+    <table><thead><tr><th scope="col">Destination</th><th scope="col">Estimated time</th><th scope="col">Cost</th></tr></thead><tbody>
+      <tr><th scope="row">Kuala Lumpur / Selangor</th><td>1–3 business days</td><td>RM10<small>Free over RM100</small></td></tr>
+      <tr><th scope="row">Peninsular Malaysia</th><td>3–5 business days</td><td>RM15</td></tr>
+      <tr><th scope="row">Sabah &amp; Sarawak</th><td>5–7 business days</td><td>RM25–50</td></tr>
+    </tbody></table></div></div>
+  <div class="posts" aria-hidden="true"><i></i><i></i></div>
+</section>
+
+<section class="rev g" aria-labelledby="h6"><h2 id="h6">What our clients say</h2>
+  <blockquote lang="ms"><footer>Amira Zahari</footer><p>“Sangat cepat! Order banner pagi, petang dah siap. Kualiti gambar pun tajam tak pecah. Terima kasih Suka Print!”</p></blockquote>
+  <blockquote><footer>Jason L.</footer><p>“Fast service and very affordable. I printed some custom t-shirts for my team and the quality was amazing. Will definitely come back for future orders.”</p></blockquote>
+  <blockquote lang="ms"><footer>Siti Mariam</footer><p>“Kedai printing terbaik yang saya pernah guna! Design cantik, harga berpatutan, dan staff pun sangat membantu. Tempah kad kahwin saya pun dari sini!”</p></blockquote>
+  <blockquote><footer>David Tan</footer><p>“Professional work for my restaurant’s menus. The premium cards they recommended were also a huge hit. Highly recommended!”</p></blockquote>
+</section>
+
+<section class="story" aria-labelledby="h7"><div class="g">
+  <div><h2 id="h7">Printing excellence since&nbsp;2015</h2>
+    <p>From a simple mission, affordable quality printing for local businesses, to 12,500+ projects for 5,000+ happy clients across Malaysia.</p>
+    <p>We use premium materials and state-of-the-art machinery, with sustainable paper choices and soy-based inks available.</p>
+    <a class="link" href="https://www.sukaprint.com/about">Our story</a></div>
+  <ul class="svc">
+    <li><a href="https://www.sukaprint.com/services"><b>Digital Printing</b><span>Business cards, flyers and brochures with quick turnaround times.</span></a></li>
+    <li><a href="https://www.sukaprint.com/services"><b>Large Format</b><span>Banners, bunting and outdoor signage that gets you noticed from a distance.</span></a></li>
+    <li><a href="https://www.sukaprint.com/services"><b>Packaging Solutions</b><span>Custom boxes, labels and stickers to elevate your product presentation.</span></a></li>
+    <li><a href="https://www.sukaprint.com/services"><b>Corporate Stationery</b><span>Letterheads, envelopes and folders that maintain brand consistency.</span></a></li>
+    <li><a href="https://www.sukaprint.com/services"><b>Graphic Design</b><span>Professional design services to bring your creative ideas to life.</span></a></li>
+    <li><a href="https://www.sukaprint.com/services"><b>Offset Printing</b><span>Cost-effective high-volume printing for magazines, booklets and catalogs.</span></a></li>
+    <li><a href="https://www.sukaprint.com/services"><b>Laser Engraving</b><span>Precision engraving on metals, wood and acrylic, from RM1.00 per unit.</span></a></li>
+  </ul>
+</div></section>
+
+<section class="sign last on-sign" aria-labelledby="h8"><div class="board">
+  <span class="big" id="big" aria-hidden="true">Kedai Mira</span>
+  <h2 id="h8">Ready when you are.</h2>
+  <div class="acts"><a class="btn js-wa" href="https://wa.me/601114141509" target="_blank" rel="noopener"><svg class="i f"><use href="#wa"/></svg> Print this name</a><a class="link" href="https://www.sukaprint.com/contact">Contact us</a></div>
+</div></section>
+</main>
+
+<footer class="foot"><div class="g">
+  <div class="fg">
+    <div><img src="assets/logo.webp" width="150" height="46" alt="SukaPrint">
+      <address>G-20-1 Jalan Dedap 14, Johor Jaya,<br>81100 Johor Bahru, Malaysia<br><a href="tel:+601114141509">+60 11-1414 1509</a><br><a href="mailto:hello@sukaprint.com">hello@sukaprint.com</a><br>Mon to Fri, 9:00 AM – 6:00 PM<br>Sat, 10:00 AM – 2:00 PM</address></div>
+    <div><h3>Customer service</h3><ul><li><a href="https://www.sukaprint.com/help-center">Help Center</a></li><li><a href="https://www.sukaprint.com/returns-refunds">Returns &amp; Refunds</a></li><li><a href="https://www.sukaprint.com/shipping-info">Shipping Info</a></li><li><a href="https://www.sukaprint.com/track-order">Track Order</a></li></ul></div>
+    <div><h3>Company</h3><ul><li><a href="https://www.sukaprint.com/about">About Us</a></li><li><a href="https://www.sukaprint.com/blog">Our Blog</a></li><li><a href="https://www.sukaprint.com/careers">Careers</a></li><li><a href="https://www.sukaprint.com/contact">Contact Us</a></li></ul></div>
+    <div><h3>Newsletter</h3><p>Be among the first to receive our exclusive deals and updates on printing services.</p>
+      <form class="news" id="news" novalidate><label class="sr" for="em">Email address</label><input id="em" type="email" placeholder="Your email" autocomplete="email" aria-describedby="nmsg"><button class="btn">Subscribe</button></form><p class="msg" id="nmsg" role="status"></p></div>
+  </div>
+  <p class="legal">© 2026 Suka Print. All rights reserved.</p>
+</div></footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <g id="tee-s"><path style="fill:var(--sign);transition:fill .35s" d="M84 12 30 32 4 88l38 18 12-16v130q66 9 132 0V90l12 16 38-18-26-56-54-20q-36 28-72 0z" stroke="rgba(0,0,0,.34)" stroke-width="1.5"/><path d="M84 12q36 28 72 0l7 3q-43 38-86 0z" fill="rgba(0,0,0,.24)"/><path d="M54 90v130M186 90v130" stroke="rgba(0,0,0,.2)" stroke-width="2"/></g>
+</defs></svg>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches,WA='https://wa.me/601114141509?text=',F='"Dela Gothic One"';
+const cx=document.createElement('canvas').getContext('2d');
+const wide=t=>{cx.font=`100px ${F},"Arial Black",sans-serif`;return cx.measureText(t).width*.985||1};
+
+// best line breaks: the split that gives the biggest lettering in the box
+function split(name,w,h,max){
+  const words=name.split(/\s+/);let best={size:0};
+  const go=(i,lines)=>{
+    if(i===words.length){const size=Math.min(w/Math.max(...lines.map(wide))*100,h/(lines.length*1.1));if(size>best.size)best={size,lines};return}
+    for(let j=i+1;j<=words.length;j++)if(lines.length<max)go(j,[...lines,words.slice(i,j).join(' ')]);
+  };go(0,[]);return best}
+function paintText(el,name){
+  const [w,h,max]=el.dataset.fit.split(',').map(Number),[x,y]=el.dataset.at.split(',').map(Number),{size,lines}=split(name,w,h,max);
+  el.setAttribute('font-size',size.toFixed(2));if(el.dataset.rot)el.setAttribute('transform',`rotate(${el.dataset.rot} ${x} ${y})`);
+  el.replaceChildren(...lines.map((l,i)=>{const t=document.createElementNS('http://www.w3.org/2000/svg','tspan');t.setAttribute('x',x);t.setAttribute('y',(y+size*(.37+(i-(lines.length-1)/2)*1.1)).toFixed(2));t.textContent=l;return t}))}
+const nm=$('#nm'),big=$('#big');
+function fitLine(el,name){const s=getComputedStyle(el),w=el.clientWidth-8;el.style.fontSize=Math.min(w/wide(name)*98,el.clientHeight*.8)+'px'}
+function draw(){
+  const name=nm.value.trim().replace(/\s+/g,' ')||'Your name';
+  fitLine(nm,nm.value||'Your name');big.textContent=name;fitLine(big,name);
+  $$('text[data-fit]').forEach(t=>paintText(t,name));
+  const msg=nm.value.trim()?`Hi SukaPrint, I'd like to print the name "${name}" on `:`Hi SukaPrint, I'd like to print `;
+  $$('.js-wa').forEach(a=>a.href=WA+encodeURIComponent(msg));bill()}
+// a name in another script may need more of the font: fetch it, then refit
+const letter=()=>{draw();document.fonts.load(`100px ${F}`,nm.value||'A').then(draw)};
+nm.addEventListener('input',letter);nm.addEventListener('focus',()=>{stop=true;nm.select()});
+nm.addEventListener('keydown',e=>{if(e.key==='Enter')nm.blur()});
+$$('[name=paint]').forEach(r=>r.addEventListener('change',()=>document.documentElement.dataset.paint=r.value));
+addEventListener('resize',draw);
+
+// clothes rail: one shirt per piece ordered, up to 60
+const rail=$('#rail'),qty=$('#qty'),qr=$('#qr');let hung=[];
+function hang(n){
+  const show=Math.min(n,60),H=rail.clientHeight,W=H*240/290,pad=Math.max(18,innerWidth*.034),room=rail.clientWidth-pad*2-W;
+  while(hung.length<show){const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','0 -50 240 290');
+    s.innerHTML='<path d="M120-20v-6a9 9 0 1 0-9-9M120-20 62 14h116z" fill="none" stroke="#6E7673" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><use href="#tee-s"/><text class="on" font-family="Dela Gothic One" data-fit="112,74,3" data-at="120,104"></text>';
+    s.style.transform=`translateX(${rail.clientWidth}px)`;rail.append(s);hung.push(s);paintText(s.lastChild,nm.value.trim()||'Your name');s.getBoundingClientRect()}
+  const step=show>1?Math.min(W*.86,room/(show-1)):0,start=pad+(room-step*(show-1))/2;
+  hung.forEach((s,i)=>{const on=i<show;s.classList.toggle('out',!on);s.style.transform=`translateX(${(on?start+i*step:rail.clientWidth).toFixed(1)}px)`})}
+function bill(){
+  const n=Math.min(999,Math.max(1,parseInt(qty.value,10)||1)),each=n>=10?11:15,sum=n*each;
+  $('#sum').textContent='RM'+sum.toLocaleString('en-MY');$('#each').textContent=`RM${each} each`;
+  $('#hint').textContent=n<10&&sum>110?`10 shirts come to RM110, less than ${n}.`:'RM11 each from 10 shirts, RM15 each below 10.';
+  $('#ob').textContent=`Order ${n} shirt${n>1?'s':''}`;
+  const name=nm.value.trim();$('#order').href=WA+encodeURIComponent(`Hi SukaPrint, I'd like to print ${n} T-shirt${n>1?'s':''}${name?` for "${name}"`:''}. Here is my design:`);
+  hang(n);return n}
+qty.addEventListener('input',()=>{qr.value=Math.min(60,bill())});qty.addEventListener('change',()=>qty.value=bill());
+qr.addEventListener('input',()=>{qty.value=qr.value;bill()});
+
+// row of signs: one open at a time
+const row=$('#row'),shops=$$('.shop');
+function open(k){shops.forEach((s,i)=>{s.classList.toggle('open',i===k);s.querySelector('button').setAttribute('aria-expanded',i===k)});
+  row.style.gridTemplateColumns=shops.map((_,i)=>i===k?'minmax(0,1fr)':'var(--tab)').join(' ')}
+shops.forEach((s,i)=>s.querySelector('button').addEventListener('click',()=>open(i)));open(0);
+
+// menus
+const nav=$('#nav'),mb=$('#mbtn'),cat=$('.nav details');
+const menu=o=>{nav.classList.toggle('on',o);mb.setAttribute('aria-expanded',o)};
+mb.addEventListener('click',()=>menu(!nav.classList.contains('on')));
+document.addEventListener('click',e=>{if(!cat.contains(e.target))cat.open=false;if(!e.target.closest('.top'))menu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(cat.open){cat.open=false;cat.firstElementChild.focus()}else if(nav.classList.contains('on')){menu(false);mb.focus()}}});
+
+// newsletter: validated, but no sign-up service is connected in this design
+$('#news').addEventListener('submit',e=>{e.preventDefault();const i=$('#em'),m=$('#nmsg');
+  if(!/^\S+@\S+\.\S+$/.test(i.value)){m.textContent='Enter an email like name@example.com.';i.setAttribute('aria-invalid','true');i.focus();return}
+  i.removeAttribute('aria-invalid');m.textContent='Design preview: sign-up isn’t connected yet.'});
+
+// once, on load: the sign is lettered and everything below is printed with it
+let stop=still;draw();
+document.fonts.load(`100px ${F}`,'Kedai Mira').then(()=>{draw();if(stop||scrollY>200)return;const full=nm.value;let k=1;
+  (function next(){if(stop){if(nm.value===full.slice(0,k-1)){nm.value=full;draw();if(document.activeElement===nm)nm.select()}return}nm.value=full.slice(0,k);draw();if(k++<full.length)setTimeout(next,95)})()});
+</script>
+</body>
+</html>
